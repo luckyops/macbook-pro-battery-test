@@ -1,5 +1,15 @@
 # Don't commit test results.
 results/
 
+# Don't commit environment config (contains credentials).
+.env
+
+# Don't commit OMC plugin state.
+.omc/
+docs/
+
+# Don't commit Vagrant runtime state.
+.vagrant/
+
 # Don't commit Drupal VM.
 drupal-vm-master/
